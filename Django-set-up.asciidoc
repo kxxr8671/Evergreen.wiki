@@ -1,17 +1,18 @@
-**Project structure**
+Project structure
 The project structure should be set up as below.
+
 Evergreen/
-# │
-# ├── evergreen_tradesource/
-# │   ├── evergreen_tradesource/
-# │   │   ├── __init__.py
-# │   │   ├── settings.py
-# │   │   ├── urls.py
-# │   │   └── wsgi.py
-# │   │
-# │   └── manage.py
-# │
-# └── vEvergreen/
+│
+├── evergreen_tradesource/
+│   ├── evergreen_tradesource/
+│   │   ├── __init__.py
+│   │   ├── settings.py
+│   │   ├── urls.py
+│   │   └── wsgi.py
+│   │
+│   └── manage.py
+│
+└── vEvergreen/
 
 launch Django server
 go to D:\ -> CD..
